@@ -1,5 +1,8 @@
 # بيانات NOAA المفتوحة — NOAA Open Data Dissemination
 
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
+
 مشروع بيانات مفتوحة لمصدر واحد: كتالوج **NOAA Open Data Dissemination (NODD)**،
 <https://www.noaa.gov/nodd/datasets>. ملف HTML واحد يعمل بالنقر المزدوج، بدون إنترنت،
 وبدون أي مكتبة خارجية.
