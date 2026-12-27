@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** أي المنتجات تُحدَّث فعلًا؟ وأيها أقدم مما يُعلن؟
+**Questions it answers:** Which datasets are actually refreshed, and which are older than advertised?
+
 
 مشروع بيانات مفتوحة لمصدر واحد: كتالوج **NOAA Open Data Dissemination (NODD)**،
 <https://www.noaa.gov/nodd/datasets>. ملف HTML واحد يعمل بالنقر المزدوج، بدون إنترنت،
@@ -136,3 +139,19 @@ third-party terms. Every dataset used here is a NOAA product.
 - In-page self-test (`?selftest=1`): every screen, control, analysis and all four simulation
   modes in both languages, 105/105 analyses rendered, zero JavaScript errors.
 - Visual review of 20 real browser screenshots in `screenshots/`.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/NOAA-NODD.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/NOAA-NODD.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
