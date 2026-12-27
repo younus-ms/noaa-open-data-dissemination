@@ -1,0 +1,16 @@
+Cairo                  EG    gsod  TMEAN 1944-2024 n=65 | HOT35 n=64 | RAIN1 n=64 | DTR n=65
+Alexandria             EG    ghcn  TMEAN 1958-2011 n=11 | HOT35 n=20 | RAIN1 n=21 | DTR n=11
+Aswan                  EG    ghcn  TMEAN 1958-2012 n=33 | HOT35 n=29 | RAIN1 n=19 | DTR n=33
+Minya                  EG    ghcn  TMEAN 1958-2019 n=32 | HOT35 n=34 | RAIN1 n=16 | DTR n=32
+Jeddah                 SA    ghcn  TMEAN 1978-2021 n=34 | HOT35 n=33 | RAIN1 n=16 | DTR n=34
+Casablanca             MA    ghcn  TMEAN 1958-2015 n=27 | HOT35 n=28 | RAIN1 n=30 | DTR n=27
+Irbid area             JO    ghcn  TMEAN 1960-2024 n=21 | HOT35 n=17 | RAIN1 n=1 | DTR n=21
+Antalya                TR    ghcn  TMEAN 1965-2001 n=19 | HOT35 n=28 | RAIN1 n=26 | DTR n=19
+Cape Town              ZA    ghcn  TMEAN 1982-2015 n=17 | HOT35 n=36 | RAIN1 n=15 | DTR n=17
+Tunis                  TN    ghcn  TMEAN 1958-2000 n=26 | HOT35 n=18 | RAIN1 n=37 | DTR n=26
+Algiers                DZ    ghcn  TMEAN 1940-2002 n=60 | HOT35 n=60 | RAIN1 n=73 | DTR n=60
+Kuwait City            KW    ghcn  TMEAN 1958-2023 n=45 | HOT35 n=48 | RAIN1 n=13 | DTR n=45
+Abu Dhabi              AE    ghcn  TMEAN 1984-2023 n=18 | HOT35 n=24 | RAIN1 n=2 | DTR n=18
+Tripoli                LY    ghcn  TMEAN 1945-1960 n=14 | HOT35 n=14 | RAIN1 n=22 | DTR n=14
+catalog rows=204 sections={'NESDIS': 102, 'NMFS': 7, 'NOS': 21, 'NWS': 43, 'UFS': 11, 'OAR': 20} providers={'Azure': 20, 'AWS': 96, 'Google': 71, 'other': 1}
+co2 years=67 1959..2025 ; gtemp 1880..2025

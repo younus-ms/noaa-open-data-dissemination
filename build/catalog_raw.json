@@ -1,0 +1,2433 @@
+[
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Climate Data Records",
+"src": "https://www.ncei.noaa.gov/products/climate-data-records",
+"prov": [
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/catalog?filter=cdr"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Atmospheric",
+"src": "https://www.ncei.noaa.gov/products/climate-data-records/atmospheric",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-cdr-atmospheric/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Oceanic",
+"src": "https://www.ncei.noaa.gov/products/climate-data-records/oceanic",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-cdr-oceanic/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Terrestrial",
+"src": "https://www.ncdc.noaa.gov/cdr/atmospheric/ocean-heat-fluxes",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-cdr-terrestrial/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Fundamental",
+"src": "https://www.ncdc.noaa.gov/cdr/atmospheric/ocean-heat-fluxes",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-cdr-fundamental/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Ocean Heat Fluxes V 2.0",
+"src": "www.ncdc.noaa.gov/cdr/atmospheric/ocean-heat-fluxes",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_HEAT_FLUXES_V2"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Precipitation Estimation from Remotely Sensed Information using Artificial Neural",
+"src": "https://www.ncdc.noaa.gov/cdr/atmospheric/precipitation-persiann-cdr",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Networks (PEOptimum Interpolation Sea Surface TemperatureRSIANN)",
+"src": "https://www.ncdc.noaa.gov/cdr/atmospheric/precipitation-persiann-cdr",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_PERSIANN-CDR"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Optimum Interpolation Sea Surface Temperature (OISST)",
+"src": "https://www.ncdc.noaa.gov/cdr/oceanic/sea-surface-temperature-optimum-interpolation",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_OISST_V2_1"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Sea Surface Temperature - Woods Hole Oceanographic Institute (WHOI) V2",
+"src": "https://www.ncdc.noaa.gov/cdr/oceanic/sea-surface-temperature-whoi",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_SST_WHOI_V2"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Vegetation - Leaf Area Index (LAI) and Fraction of Absorbed Photosynthetically",
+"src": "https://www.ncdc.noaa.gov/cdr/terrestrial/leaf-area-index-and-fapar",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Active Radiation (FAPAR)",
+"src": "https://www.ncdc.noaa.gov/cdr/terrestrial/leaf-area-index-and-fapar",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_AVHRR_LAI_FAPAR_V4"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Cloud-to-Ground Lightning Strikes - National Severe Storms Laboratory (NSSL)",
+"src": "https://www.nssl.noaa.gov/research/lightning/",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/lightning?filter=solution-type:dataset&q=NOAA&id=d18e2712-bc50-471a-bf22-a2de3d9489d9"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Crowdsourced Bathymetry",
+"src": "https://www.ngdc.noaa.gov/iho/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-dcdb-bathymetry-pds/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Defense Meteorological Satellite Program (DMSP)",
+"src": "https://www.ospo.noaa.gov/Operations/DMSP/index.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Global Radiance-calibrated nighttime lights V4",
+"src": "https://ngdc.noaa.gov/eog/dmsp/download_radcal.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Operational Linescan System  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_DMSP-OLS_CALIBRATED_LIGHTS_V4"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Nighttime Lights Time Series V4",
+"src": "https://ngdc.noaa.gov/eog/dmsp/downloadV4composites.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Operational Linescan System   》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_DMSP-OLS_NIGHTTIME_LIGHTS"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Enterprise Rainfall Rate L3 - 10 Minute Rain Rate",
+"src": "https://www.ospo.noaa.gov/products/atmosphere/err/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ghe/"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/ghe"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Global Historical Climatology Network (GHCN)",
+"src": "https://www.ncei.noaa.gov/products/land-based-station",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Global Historical Climatology Network - Hourly (GHCN - H)",
+"src": "https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ghcnh/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Global Historical Climatology Network - Daily (GHCN - D)",
+"src": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ghcn/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/ghcn-d?filter=solution-type:dataset&q=NOAA&id=9d500d1d-fda4-4413-a789-d8786fd6592e&pli=1"
+},
+{
+"p": "Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/noaa-nclimgrid-monthly"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Global Historical Climatology Network - Daily (GHCN - M)",
+"src": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-monthly",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/ghcn-m?filter=solution-type:dataset&q=NOAA&id=01fd1b8f-7254-4ded-b71e-fcb389478d5b"
+},
+{
+"p": "Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/noaa-nclimgrid-monthly"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Global Relief Model (ETOPO1)",
+"src": "https://www.ngdc.noaa.gov/mgg/global/",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "1 Arc-Minute Elevation",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_NGDC_ETOPO1"
+},
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_NGDC_ETOPO1"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "GOES-16",
+"src": "https://www.goes-r.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-goes/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/goes-16?filter=solution-type:dataset&q=NOAA&id=5babd633-afa0-4e40-9dba-0587f4aabc47"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/catalog?filter=goes"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 1b",
+"src": "https://www.goes-r.gov/products/data/ABI-L1b-ContFullDisk.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Cloud Top Height",
+"src": "https://www.goes-r.gov/products/baseline-cloud-top-height-cloud-layer.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Cloud Top Temperature",
+"src": "https://www.goes-r.gov/products/baseline-cloud-top-temp.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Clear Sky Mask",
+"src": "https://www.goes-r.gov/products/baseline-clear-sky-mask.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Cloud Top Phase",
+"src": "https://www.goes-r.gov/products/baseline-cloud-phase.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Aerosol Detection",
+"src": "https://www.goes-r.gov/products/baseline-aerosol-detection.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Aerosol Optical Depth",
+"src": "https://www.goes-r.gov/products/baseline-aerosol-opt-depth.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Cloud and Moisture Imagery",
+"src": "https://www.goes-r.gov/products/baseline-cloud-moisture-imagery.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Cloud Optical Depth",
+"src": "https://www.goes-r.gov/products/baseline-cloud-opt-depth.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Cloud Particle Size",
+"src": "https://www.goes-r.gov/products/baseline-cloud-particle-size-dist.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Cloud Top Pressure",
+"src": "https://www.goes-r.gov/products/baseline-cloud-top-pressure.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Derived Motion Winds",
+"src": "https://www.goes-r.gov/products/baseline-derived-motion-winds.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Derived Stability Indices",
+"src": "https://www.goes-r.gov/products/baseline-derived-stability-indices.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Downward Shortwave Radiation",
+"src": "https://www.goes-r.gov/products/baseline-DSR.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Fog and Low Stratus",
+"src": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01572",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Fire (Hot Spot Characterization)",
+"src": "https://www.goes-r.gov/products/baseline-fire-hot-spot.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Land Surface Temperature",
+"src": "https://www.goes-r.gov/products/baseline-LST.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Land Surface Albedo",
+"src": "https://www.goes-r.gov/products/LSA.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Land Surface Bidirectional Reflectance Factor",
+"src": "https://www.goes-r.gov/products/BRF.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Legacy Vertical Moisture Profile",
+"src": "https://www.goes-r.gov/products/baseline-legacy-vert-moisture-profile.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Legacy Vertical Temperature Profile",
+"src": "https://www.goes-r.gov/products/baseline-legacy-vert-temp-profile.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Cloud and Moisture Imagery: Multi-Band Format",
+"src": "https://www.goes-r.gov/products/baseline-cloud-moisture-imagery.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Rainfall Rate (Quantitative Precipitation Estimate) Full Disk",
+"src": "https://www.goes-r.gov/products/baseline-rainfall-rate-qpe.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Reflected Shortwave Radiation Top-Of-Atmosphere",
+"src": "https://www.goes-r.gov/products/baseline-TOA.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Sea Surface (Skin) Temperature Full Disk (ABI-L2-SSTF)",
+"src": "https://www.goes-r.gov/products/baseline-SST.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Total Precipitable Water",
+"src": "https://www.goes-r.gov/products/baseline-total-precipitable-water.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Advanced Baseline Imager Level 2 Volcanic Ash: Detection and Height Full Disk",
+"src": "https://www.goes-r.gov/products/baseline-volcanic-ash.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Energetic Heavy Ions",
+"src": "https://www.goes-r.gov/products/baseline-energetic-heavy-ions.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Geomagnetic Field",
+"src": "https://www.goes-r.gov/products/baseline-geomagnetic-field.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Geostationary Lightning Mapper Level 2 Lightning Detection",
+"src": "https://www.goes-r.gov/products/baseline-lightning-detection.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Ice Age and Thickness",
+"src": "https://www.goes-r.gov/products/opt2-sea-lake-ice-age.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Ice Concentration and Extent",
+"src": "https://www.goes-r.gov/products/opt2-sea-lake-ice-concentration.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Fog and Low Stratus Cloud Product",
+"src": "https://www.ospo.noaa.gov/products/atmosphere/clouds.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "L2+ Derived Motion Winds - Vapor",
+"src": "https://www.goes-r.gov/products/baseline-derived-motion-winds.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Mag. Electrons & Protons",
+"src": "https://www.goes-r.gov/products/baseline-MEI-high-energy.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Med & High Energy",
+"src": "https://www.goes-r.gov/products/baseline-MEI-high-energy.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Solar & Galactic Protons",
+"src": "https://www.goes-r.gov/products/baseline-solar-galactic-protons.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Solar Flux",
+"src": "https://www.ngdc.noaa.gov/stp/satellite/goes-r.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "EUV",
+"src": "https://www.ngdc.noaa.gov/stp/satellite/goes-r.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Solar Ultraviolet Imager Level 1b Extreme Ultraviolet",
+"src": "https://www.goes-r.gov/products/baseline-solar-xray-imagery.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Global Mosaic of Geostationary Satellite Imagery (GMGSI)",
+"src": "https://www.ospo.noaa.gov/Products/imagery/index.html",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-gmgsi/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Global Surface Summary of the Day (GSOD)",
+"src": "https://data.noaa.gov/onestop/collections/details/33ac52f2-4da3-471c-9059-7f4485baa498",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-gsod/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/gsod?filter=solution-type:dataset&q=NOAA&id=c6c1b652-3958-4a47-9e58-552a546df47f"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Gridded Satellite Data B1 (GRIDSAT-B1)",
+"src": "https://www.ncdc.noaa.gov/gridsat/",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Geostationary IR Channel Brightness Temperature",
+"src": "https://www.ncei.noaa.gov/products/gridded-geostationary-brightness-temperature",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_GRIDSAT-B1_V2"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Himawari",
+"src": "https://www.ospo.noaa.gov/Products/imagery/himawari.html",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-himawari/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/bigquery-public-data/himawari?hl=ja&project=nmfs-trusted-images"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Integrated Surface Database (ISD)",
+"src": "https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-isd/"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/noaa-isd"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "International Best Track Archive for Climate Stewardship (IBTrACS)",
+"src": "https://www.ncdc.noaa.gov/ibtracs/",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/hurricanes?filter=solution-type:dataset&q=NOAA&id=fa502e93-02a3-4606-8918-5d44a5e8f8f0"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "International Comprehensive Ocean (ICOADS) - Atmosphere Data Set",
+"src": "https://icoads.noaa.gov/",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/icoads?filter=solution-type:dataset&q=NOAA&id=23fff065-a7df-4ab5-a771-a41504773070"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Joint Polar Satellite System (JPSS)",
+"src": "https://www.nesdis.noaa.gov/about/our-offices/joint-polar-satellite-system-jpss-program-office",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "NOAA-20  》  》 》Microsoft Azure (must access via command line or Azure Portal at this time) ()",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-jpss/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-jpss?hl=en&project=nmfs-trusted-images"
+},
+{
+"p": "jpss.blob.core.windows.net/noaa-20",
+"u": "https://jpss.blob.core.windows.net/noaa-20"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "NOAA-21  》  》 》Microsoft Azure (must access via command line or Azure Portal at this time) ()",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-jpss/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-jpss?hl=en&project=nmfs-trusted-images"
+},
+{
+"p": "jpss.blob.core.windows.net/noaa-21",
+"u": "https://jpss.blob.core.windows.net/noaa-21"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Suomi NPP (SNPP) 》  》 》Microsoft Azure (must access via command line or Azure Portal at this time) ()",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-jpss/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-jpss?hl=en&project=nmfs-trusted-images"
+},
+{
+"p": "jpss.blob.core.windows.net/snpp",
+"u": "https://jpss.blob.core.windows.net/snpp"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Joint Polar Satellite System (JPSS) Reprocessed",
+"src": "https://www.nesdis.noaa.gov/about/our-offices/office-of-low-earth-orbit-observations",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "NOAA-20 VIIRS LST  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/gcp-noaa-nesdis-n20/reprocessed/VIIRS-JRR-LST"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Suomi NPP (SNPP)  VIIRS LST  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/gcp-noaa-nesdis-snpp/reprocessed/VIIRS-JRR-LST;tab=objects?prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "Korea Meteorological Administration (KMA) GK-2A Satellite",
+"u": "https://nmsc.kma.go.kr/enhome/html/base/cmm/selectPage.do?page=satellite.gk2a.intro"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-gk2a-pds/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Passive Acoustic Monitoring",
+"src": "https://www.ncei.noaa.gov/products/passive-acoustic-data",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/passive_acoustic_monitoring?_ga=2.199135983.-1592086358.1612990238"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Polar Orbiting Environmental Satellites (POES)",
+"src": "https://www.ospo.noaa.gov/Operations/POES/index.html",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Daily Aerosol Optical Thickness (AOT) Over Global Oceans V.3  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_AVHRR_AOT_V3"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Pathfinder Version 5.3 Collated Global 4km Sea Surface Temperature  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_SST_PATHFINDER_V53"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Surface Reflectance, Version 5  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_AVHRR_SR_V5"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "GIMMS Normalized Difference Radiation (NDVI)  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GIMMS_3GV0"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Cloud Properties, Reflectance, and Brightness Temperatures V 5.3  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CDR_PATMOSX_V53"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Severe Weather Data Inventory (SWDI)",
+"src": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00773",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-swdi/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Significant Earthquakes Database",
+"src": "http://data.noaa.gov//metaview/page?xml=NOAA/NESDIS/NGDC/MGG/Hazards/iso/xml/G012153.xml&view=getDataView&header=none",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-earthquakes?filter=solution-type:dataset&q=NOAA&id=5caa0e7e-a125-489f-afe2-480f51c77ed8"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Space Weather Follow-On Mission GOES-19 (SWFO-CCOR)",
+"src": "https://www.nesdis.noaa.gov/our-satellites/future-programs/space-weather-follow-program",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nesdis-swfo-ccor-1-pds/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Tropical Cyclone Precipitation, Infrared, Microwave, and Environmental Dataset (TC PRIMED)",
+"src": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C01685/html",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nesdis-tcprimed-pds/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Tsunami Cause & Event Data",
+"src": "https://ngdc.noaa.gov/hazard/tsu.shtml",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/tsunamis?supportedpurview=project"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "U.S. Climate Gridded Dataset - Daily & Monthly (NClimGrid)",
+"src": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00332",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nclimgrid/"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/noaa-nclimgrid-monthly"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "U.S. Climate Normals",
+"src": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-climate-normals/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Visible Infrared Imaging Radiometer Suite (VIIRS)",
+"src": "https://ncc.nesdis.noaa.gov/VIIRS/",
+"prov": []
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Night Time Day/Night Band Composites V1",
+"src": "https://ngdc.noaa.gov/eog/viirs/download_dnb_composites.html",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_DNB_MONTHLY_V1_VCMCFG"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Stray Light Corrected Night Time Day/Night Band Composite V1",
+"src": "https://ngdc.noaa.gov/eog/viirs/download_dnb_composites.html",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_DNB_MONTHLY_V1_VCMSLCFG"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "Water Column Sonar",
+"src": "https://www.ncei.noaa.gov/products/water-column-sonar-data",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/ncei-wcsd-archive/"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "World Ocean Database (WOD)",
+"src": "https://www.ncei.noaa.gov/products/world-ocean-database",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-wod/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/world-ocean-database"
+}
+]
+},
+{
+"sec": "NESDIS",
+"secname": "National Environmental Satellite, Data, and Information Service (NESDIS)",
+"name": "back to top",
+"src": "#top",
+"prov": []
+},
+{
+"sec": "NMFS",
+"secname": "National Marine Fisheries Service (NMFS)",
+"name": "Alaska Fisheries Science Center (AFSC)",
+"src": "https://www.fisheries.noaa.gov/about/alaska-fisheries-science-center",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/nmfs_odp_afsc;tab=objects?project=noaa-gcs-public-data&prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "NMFS",
+"secname": "National Marine Fisheries Service (NMFS)",
+"name": "Greater Atlantic Regional Fisheries Office (GARFO)",
+"src": "https://www.fisheries.noaa.gov/about/greater-atlantic-regional-fisheries-office",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/nmfs_odp_garfo;tab=objects?project=noaa-gcs-public-data&prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "NMFS",
+"secname": "National Marine Fisheries Service (NMFS)",
+"name": "Northeast Fisheries Science Center (NEFSC)",
+"src": "https://www.fisheries.noaa.gov/about/northeast-fisheries-science-center",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/nmfs_odp_nefsc;tab=objects?prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "NMFS",
+"secname": "National Marine Fisheries Service (NMFS)",
+"name": "Northwest Fisheries Science Center (NWFSC)",
+"src": "https://www.fisheries.noaa.gov/about/northwest-fisheries-science-center",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/nmfs_odp_nwfsc;tab=objects?project=noaa-gcs-public-data&prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "NMFS",
+"secname": "National Marine Fisheries Service (NMFS)",
+"name": "Pacific Islands Fisheries Science Center (PIFSC)",
+"src": "https://www.fisheries.noaa.gov/about/pacific-islands-fisheries-science-center",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/nmfs_odp_pifsc;tab=objects?project=noaa-gcs-public-data&prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "NMFS",
+"secname": "National Marine Fisheries Service (NMFS)",
+"name": "Southeast Fisheries Science Center (SEFSC)",
+"src": "https://www.fisheries.noaa.gov/about/southeast-fisheries-science-center",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/nmfs_odp_sefsc"
+}
+]
+},
+{
+"sec": "NMFS",
+"secname": "National Marine Fisheries Service (NMFS)",
+"name": "Southwest Fisheries Science Center (SWFSC)",
+"src": "https://www.fisheries.noaa.gov/about/southwest-fisheries-science-center",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/nmfs_odp_swfsc;tab=objects?project=noaa-gcs-public-data&prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "NMFS",
+"secname": "National Marine Fisheries Service (NMFS)",
+"name": "back to top",
+"src": "#top",
+"prov": []
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "3-D Surge and Tide Operational Forecast System for the Atlantic Basin (STOFS-3D-Atlantic)",
+"src": "https://polar.ncep.noaa.gov/estofs/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nos-stofs3d/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "C-CAP Regional Land Cover",
+"src": "https://coast.noaa.gov/digitalcoast/data/ccapregional.html",
+"prov": [
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/noaa-c-cap"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Coastal LiDAR",
+"src": "https://www.coast.noaa.gov/dataviewer/#/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-coastal-lidar/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Coastal Ocean Reanalysis (CORA)",
+"src": "https://tidesandcurrents.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nos-cora/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Continuously Operating Reference Stations (CORS) Network (NCN)",
+"src": "https://geodesy.noaa.gov/CORS/data.shtml",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ncn/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Crowdsourced Bathymetry",
+"src": "https://nauticalcharts.noaa.gov/updates/category/crowdsourced-bathymetry/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-dcdb-bathymetry-pds/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "East Coast Community Ocean Forecast System (ECCOFS)",
+"u": "https://github.com/myroms/roms_eccofs/wiki/Overview"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nos-eccofs/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Emergency Response Imagery (ERI)",
+"src": "https://storms.ngs.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-eri/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Global Surge and Tide Operational Forecast System 2-D (STOFS-2D-Global)",
+"src": "https://polar.ncep.noaa.gov/estofs/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-gestofs/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Historical Maps and Charts",
+"src": "https://nauticalcharts.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-historicalcharts/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "IOOS MARACOOS Regional Ocean Modeling System (ROMS) \"Doppio\" Data Assimilative Reanalysis",
+"u": "https://www.seanoe.org/data/00785/89673/"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ioos-roms-doppio/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "JISAO’s Seasonal Coastal Ocean Prediction of the Ecosystem (J-SCOPE)",
+"u": "https://www.nanoos.org/products/j-scope/home.php"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-jscope/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Marine Critical Minerals (MCM)",
+"src": "https://oceanservice.noaa.gov/deep-seabed-mineral-resources/mapping.html",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-mcm?project=noaa-public"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "National Bathymetric Source (NBS)",
+"src": "https://nauticalcharts.noaa.gov/data/bluetopo_specs.html",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-bathymetry/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "NOAA NGA Satellite Computed Bathymetry Assessment (SCuBA)",
+"u": "https://github.com/NOAA-Big-Data-Program/nodd-data-docs/blob/main/SCuBA/NOAA_website_SCUBA_22MAY24_GOLD.docx.pdf"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nos-scuba-icesat2-pds/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Office of Coast Survey - Hydrographic Survey Data",
+"src": "https://nauticalcharts.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ocs-hydrodata/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Operational Forecast System (OFS)",
+"src": "https://tidesandcurrents.noaa.gov/models.html",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ofs/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "Operational Forecast System (OFS) - IOOS Supported Cloud-Optimized Version",
+"src": "https://ioos.noaa.gov/data/access-ioos-data/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nodd-kerchunk/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "S-102 Bathymetric Surface Data",
+"src": "https://marinenavigation.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-s102/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "S-104 Bathymetric Surface Data",
+"src": "https://marinenavigation.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-s104/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "S-111 Surface Water Currents Data",
+"src": "https://marinenavigation.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-s111/"
+}
+]
+},
+{
+"sec": "NOS",
+"secname": "National Ocean Service (NOS)",
+"name": "back to top",
+"src": "#top",
+"prov": []
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "Analysis of Record for Calibration (AORC)",
+"u": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.13143"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nws-aorc/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "CFS Reanalysis",
+"src": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00765#:~:text=The%20CFS%20Reanalysis%20provides%20estimates,ice%20over%20the%201979%2D2011",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CFSR"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Climate Forecast System (CFS)",
+"src": "https://www.ncei.noaa.gov/products/weather-climate-models/climate-forecast-system",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-cfs/"
+},
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CFSV2_FOR6H"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/noaa-cfs"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Conventional Observation Reanalysis (CORe)",
+"src": "https://www.cpc.ncep.noaa.gov/products/CORe/pns/eval/eval_datasets.html",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-core?project=nmfs-trusted-images"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "Global Data Assimilation System (DA) Test Data (GDAS)",
+"u": "https://github.com/NOAA-EMC/GDASApp/wiki"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ufs-gdas-pds/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Global Ensemble Forecast System (GEFS)",
+"src": "https://www.ncei.noaa.gov/products/weather-climate-models/global-ensemble-forecast",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-gefs/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/gfs-ensemble-forecast-system?project=nmfs-trusted-images"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/noaa-gefs"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Global Ensemble Forecast System (GEFS) Wave Ensemble Reforecast",
+"src": "https://polar.ncep.noaa.gov/waves/ensemble/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-wave-ensemble-reforecast/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Global Ensemble Forecast System (GEFS) v12- Reforecast",
+"src": "https://psl.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-gefs-reforecast/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/global-ensemble-forecast-system-retrospective;tab=objects?prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Global Ensemble Forecast System (GEFS) v13 - Replay",
+"src": "https://psl.noaa.gov/data/ufs_replay/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ufs-gefsv13replay-pds/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/noaa-ufs-gefsv13replay;tab=objects?prefix=&forceOnObjectsSortingFiltering=false"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://noaaufs.blob.core.windows.net/gefsv13replay"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Global Forecast System (GFS)",
+"src": "https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-gfs-bdp-pds/"
+},
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GFS0P25"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/noaa-gfs"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Global Forecast System (GFS) Warm Start",
+"src": "https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-gfs-bdp-pds/"
+},
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GFS0P25"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/gfs-warm-start"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Global Real-Time Ocean Forecast System (Global RTOFS)",
+"src": "https://polar.ncep.noaa.gov/global/#:~:text=The%20global%20operational%20Real%2DTime,Weather%20Service%20in%20a%20strong",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-rtofs/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Global Real-Time Ocean Forecast System (Global RTOFS) - IOOS Supported Cloud-Optimized Version",
+"src": "https://ioos.noaa.gov/data/access-ioos-data/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nodd-kerchunk/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "High Resolution Rapid Refresh Model (HRRR)",
+"src": "https://rapidrefresh.noaa.gov/hrrr/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-hrrr-pds/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/hrrr?supportedpurview=project"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/noaa-hrrr"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Hurricane Analysis and Forecast System (HAFS)",
+"src": "https://wpo.noaa.gov/the-hurricane-analysis-and-forecast-system-hafs/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nws-hafs/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Hydrologic Ensemble Forecast Service (HEFS)",
+"src": "https://www.weather.gov/dmx/hefs_info",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-hefs?project=noaa-public"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Multi-Radar Multi-Sensor System (MRMS)",
+"src": "https://www.nssl.noaa.gov/projects/mrms/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-mrms-pds/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/noaa-mrms;tab=objects?pli=1&prefix=&forceOnObjectsSortingFiltering=false"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/catalog?filter=mrms"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "National Air Quality Forecast Capability (NAQFC)",
+"src": "https://vlab.noaa.gov/web/osti-modeling/air-quality",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nws-naqfc-pds/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "National Blend of Models (NBM)",
+"src": "https://vlab.noaa.gov/web/mdl/nbm",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nbm/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "National Blend of Models (NBM) Parallel",
+"src": "https://vlab.noaa.gov/web/mdl/nbm",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nbm-parallel/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "National Digital Forecast Database (NDFD)",
+"src": "https://vlab.noaa.gov/web/mdl/ndfd",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ndfd/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "NDFD Historical",
+"src": "https://vlab.noaa.gov/web/mdl/ndfd",
+"prov": [
+{
+"p": "Cornell University Earth & Atmospheric Sciences (EAS) Data Lake",
+"u": "https://datalake.eas.cornell.edu/"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/cornell-eas-data-lake/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "National Water Model",
+"src": "http://water.noaa.gov/about/nwm",
+"prov": []
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Analysis & Forecast 》 》 》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nwm-pds/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/national-water-model?filter=solution-type:dataset&q=NOAA&id=2b3b4e1c-20ad-455c-89c5-7c09b82c7f98"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/noaa-nwm"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Reanalysis V 1.2 》 》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/nwm-archive/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/national-water-model?supportedpurview=project"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Reanalysis V 2.0 》 》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/nwm-archive/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/national-water-model?supportedpurview=project"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Reanalysis V 2.1 》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/nwm-archive/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Reanalysis V 3.0 》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/nwm-archive/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "National Water Model Short and Medium Range Forecast - IOOS Supported Cloud-Optimized Version",
+"src": "https://ioos.noaa.gov/data/access-ioos-data/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nodd-kerchunk/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Next Generation Weather Radar (NEXRAD)",
+"src": "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar",
+"prov": []
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "NEXRAD Level 2 Real-Time and Archive Data 》 》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nexrad/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/nexradl2?filter=solution-type:dataset&q=NOAA&id=d136b33e-f18c-463c-a3c7-f41bd250bc45"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "NEXRAD Level 3 Real-Time and Archive Data 》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/nexrad-l3"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "North American Mesoscale (NAM) Forecast System",
+"src": "https://www.emc.ncep.noaa.gov/emc/pages/numerical_forecast_systems/nam.php",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nam/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "North American Multi-Model Ensemble (NMME)",
+"src": "https://www.cpc.ncep.noaa.gov/products/NMME/about.html",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nmme/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Observations for Global Workflow (GW) Test Cases",
+"src": "https://epic.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-epic-global-release/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Rapid Refresh (RAP)",
+"src": "https://rapidrefresh.noaa.gov/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-rap/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/rapid-refresh"
+},
+{
+"p": "Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/dataset/storage/noaa-rap"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Rapid Refresh Forecast System (RRFS) Operational",
+"src": "https://www.nco.ncep.noaa.gov/pmb/products/rrfs/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-rrfs-ops/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Real-Time Mesoscale Analysis (RTMA)",
+"src": "https://www.nco.ncep.noaa.gov/pmb/products/rtma/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-rtma/"
+},
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_NWS_RTMA"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Space Weather Prediction Center (SWPC) Forecasts",
+"src": "https://www.swpc.noaa.gov/forecasts",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-space-weather/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Preliminary",
+"src": "https://www.spc.noaa.gov/climo/reports/yesterday.html",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/noaa-spc-storm-reports?filter=solution-type:dataset&q=NOAA&id=55843881-e62e-4f7b-86a7-3f6a26574370"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Severe Storm Events Database",
+"src": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00773",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-swdi/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/details/noaa-public/severe-storm-events"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Wang Sheeley Arge (WSA) Enlil Solar Wind Prediction",
+"src": "https://www.swpc.noaa.gov/products/wsa-enlil-solar-wind-prediction",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-wsa-enlil/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "Whole Atmosphere Model-Ionosphere Plasmasphere Electrodynamics (WAM-IPE) Forecast System (WFS)",
+"src": "https://www.swpc.noaa.gov/products/wam-ipe",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nws-wam-ipe/"
+}
+]
+},
+{
+"sec": "NWS",
+"secname": "National Weather Service (NWS)",
+"name": "back to top",
+"src": "#top",
+"prov": []
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "[Legacy Model Retirement Information]",
+"src": "https://vlab.noaa.gov/web/osti-modeling/legacy-model-retirement",
+"prov": []
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "NOAA EAGLE (Experimental AI Global and Limited-Area Ensemble) Global Deterministic and Ensemble Forecasts",
+"u": "https://graphcastgfs.readthedocs.io/en/latest/index.html"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-nws-graphcastgfs-pds/"
+}
+]
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "High-Resolution Rapid Refresh Ensemble (HRRRE) / Rapid Refresh Forecast System (RRFS) Experimental Runs",
+"src": "http://gsl.noaa.gov/focus-areas/unified_forecast_system/rrfs",
+"prov": []
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "Rapid Refresh Forecast System (RRFS) Prototype",
+"u": "https://registry.opendata.aws/noaa-rrfs/"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-rrfs/"
+}
+]
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "Unified Forecast System (UFS)",
+"src": "https://www.weather.gov/news/210403-ufs",
+"prov": []
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "UFS Regression Testing  》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ufs-regtests/"
+}
+]
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "UFS Short Range Weather  》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ufs-shortrangeweather/"
+}
+]
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "Amazon Web Services",
+"src": "https://noaa-ufs-mrw-pds.s3.amazonaws.com/index.html",
+"prov": []
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "UFS Land Data Assimilation (DA) System 》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ufs-land-da/"
+}
+]
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "UFS Marine Reanalysis 1979-2019 data 》",
+"src": "",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ufs-marinereanalysis/"
+}
+]
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "Subseasonal to Seasonal Prototype 5 (UFS Prototype 5)",
+"src": "https://vlab.noaa.gov/web/ufs-r2o/coupled-model-prototype5",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ufs-s2s/"
+}
+]
+},
+{
+"sec": "UFS",
+"secname": "NOAA Developmental Data",
+"name": "back to top",
+"src": "#top",
+"prov": []
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "AI Weather Prediction (AIWP) Model Reforecasts",
+"u": "https://aiweather.cira.colostate.edu/"
+},
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/aiwp/"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "》",
+"src": "",
+"prov": [
+{
+"p": "Applied Climate Information System (ACIS)",
+"u": "https://www.rcc-acis.org/index.html"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/noaa-nrcc-acis-nn-daily"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Changing Ecosystems and Fisheries Initiative (CEFI)",
+"src": "https://psl.noaa.gov/cefi_portal/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://noaa-oar-cefi-regional-mom6-pds.s3.us-east-1.amazonaws.com/index.html"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/noaa-oar-cefi-regional-mom6;tab=objects?inv=1&invt=Abx0kQ&prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Climate Resilience Information System CONUS Thresholds",
+"src": "https://cris.climate.gov/pages/about-the-data",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-cris-hist/"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Global Drifter Program-Hourly Position, Current, and Sea Surface Temperature",
+"src": "https://www.aoml.noaa.gov/phod/gdp/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-oar-hourly-gdp/"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Global Forecast System (GFS) netCDF Formatted Data",
+"src": "https://www.arl.noaa.gov/research/surface-atmosphere-exchange-home/tools-and-products/nacc-nacc-cloud/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-oar-arl-nacc-pds/"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Gridded Ocean Biogeochemistry from Artificial Intelligence (GOBAI)",
+"src": "https://www.pmel.noaa.gov/gobai/",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-gobai?project=noaa-public"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "HYSPLIT-Compatible Meteorological Data Archives",
+"src": "https://www.ready.noaa.gov/documents/Tutorial/html/index.html",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-arl-hysplit/"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Multi-Year Reanalysis of Remotely Sensed Storms (MYRORSS)",
+"src": "https://repository.library.noaa.gov/view/noaa/39052",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-oar-myrorss-pds/"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "National Integrated Drought Information System (NIDIS)",
+"src": "https://cpo.noaa.gov/national-integrated-drought-information-system/",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/storage/browser/noaa-nidis-drought-gov-data;tab=objects?prefix=&forceOnObjectsSortingFiltering=false"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "NCEP/NCAR Reanalysis Data",
+"src": "https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html",
+"prov": []
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Sea-Level Pressure",
+"src": "https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.pressure.html",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NCEP_RE_sea_level_pressure"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Surface Temperature",
+"src": "https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.surface.html",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NCEP_RE_surface_temp"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Water Vapor  》",
+"src": "",
+"prov": [
+{
+"p": "Google",
+"u": "https://developers.google.com/earth-engine/datasets/catalog/NCEP_RE_surface_wv"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "NOAA NASA Joint Archive (NNJA) of Observations for Earth Systems Reanalysis",
+"src": "https://psl.noaa.gov/data/nnja_obs/",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-reanalyses-pds/"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "PMEL Ocean Climate Stations (Keo & Papa)",
+"src": "https://www.pmel.noaa.gov/ocs/research-overview",
+"prov": [
+{
+"p": "Amazon Web Services",
+"u": "https://registry.opendata.aws/noaa-ocean-climate-stations/"
+},
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-pmel-ocean-climate-stations-moorings?project=nmfs-trusted-images"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Random Forest Regression Ocean Maps (RFROM)",
+"src": "https://www.pmel.noaa.gov/rfrom/",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-rfrom?project=noaa-public&rapt=AEjHL4M7cgTJE5kebIS_RUBQa_xMTXHGkCLenkWygy3GpxFAmzJFMWCB73EOJJsibG6I17qowzOPNkx6NE3pCrQlKuxNQxfHG5F3FqK_Fgl1YRXV3sh8zWs"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Seamless System for Prediction and Earth System Research (SPEAR)",
+"src": "https://www.gfdl.noaa.gov/spear/",
+"prov": []
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "X-SHiELD (System for High-Resolution Prediction on Earth-to-Local Domains)",
+"src": "https://www.gfdl.noaa.gov/shield/",
+"prov": [
+{
+"p": "Google",
+"u": "https://console.cloud.google.com/marketplace/product/noaa-public/noaa-x-shield?project=noaa-public"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Google Cloud Platform Google is collaborating with NOAA to enable you to take advantage of the powerful and easy-to-use big data processing services of Google Cloud Platform, such as Google BigQuery, Google Cloud Dataflow, the richness of the Hadoop/Spark ecosystem, and the NOAA's comprehensive datasets to enable you to advance science or enhance your business.",
+"src": "",
+"prov": [
+{
+"p": "Learn more about the data and how to access it on the AWS Open Dataset page.",
+"u": "https://registry.opendata.aws/"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "Microsoft Azure Microsoft's collaboration takes a significant step toward realizing the promise of open data and innovation, allowing government and private industry to take advantage of the consolidation of NOAA data in a cloud repository. This, combined with the proximity of vast computing resources, will allow our partners and customers to develop new solutions for citizens and customers.",
+"src": "",
+"prov": [
+{
+"p": "Start exploring NOAA's data on Google Cloud Platform link.",
+"u": "https://cloud.google.com/solutions/datasets"
+}
+]
+},
+{
+"sec": "OAR",
+"secname": "Oceanic and Atmospheric Research (OAR)",
+"name": "",
+"src": "",
+"prov": [
+{
+"p": "Start exploring NOAA's data on Microsoft Azure",
+"u": "https://planetarycomputer.microsoft.com/catalog?filter=noaa"
+}
+]
+}
+]
